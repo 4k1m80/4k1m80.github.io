@@ -1,19 +1,20 @@
 <SysBook="Default">
 <SysPage="RAINBOW CALENDAR">
 <size=150%>
-<sprite index=0> <b><color=#83ccf0><t:1797274800:D></color></b> Wholesome Coffee Hour EU                                <b><color=#83ccf0><t:1797274800:t></color></b>   2h   Room: Commons
-<sprite index=0> <b><color=#89afda><t:1797361200:D></color></b> Wholesome Coffee Hour EU                                <b><color=#89afda><t:1797361200:t></color></b>   2h   Room: Commons
-<sprite index=0> <b><color=#9092c5><t:1797375600:D></color></b> Poetry Slam                                             <b><color=#9092c5><t:1797375600:t></color></b>   1h   Room: Commons
-<sprite index=0> <b><color=#a98cbd><t:1797447600:D></color></b> Wholesome Coffee Hour EU                                <b><color=#a98cbd><t:1797447600:t></color></b>   2h   Room: Commons
-<sprite index=0> <b><color=#ce96bf><t:1797534000:D></color></b> Wholesome Coffee Hour EU                                <b><color=#ce96bf><t:1797534000:t></color></b>   2h   Room: Commons
-<sprite index=0> <b><color=#ec9eba><t:1797537600:D></color></b> Art Class with Prof. Polygone                           <b><color=#ec9eba><t:1797537600:t></color></b>   1h   Room: Art Room / DC
-<sprite index=0> <b><color=#ee9d9e><t:1797620400:D></color></b> Voice Training with Prof․ Aurelia Vox ( EU )            <b><color=#ee9d9e><t:1797620400:t></color></b>   1h   Room: Lecture Hall
-<sprite index=0> <b><color=#ef9c82><t:1797620400:D></color></b> Wholesome Coffee Hour EU                                <b><color=#ef9c82><t:1797620400:t></color></b>   2h   Room: Commons
-<sprite index=0> <b><color=#f4b987><t:1797645600:D></color></b> Voice Training with Prof․ Aurelia Vox ( NA )            <b><color=#f4b987><t:1797645600:t></color></b>   1h   Room: Lecture Hall
-<sprite index=0> <b><color=#fbdd94><t:1797706800:D></color></b> Wholesome Coffee Hour EU                                <b><color=#fbdd94><t:1797706800:t></color></b>   2h   Room: Commons
-<sprite index=0> <b><color=#eceb9c><t:1797714000:D></color></b> Voice Dysphoria Lecture                                 <b><color=#eceb9c><t:1797714000:t></color></b>   1h   Room: Lecture Hall
-<sprite index=0> <b><color=#bed99a><t:1797793200:D></color></b> Wholesome Coffee Hour EU                                <b><color=#bed99a><t:1797793200:t></color></b>   2h   Room: Commons
-<sprite index=0> <b><color=#8fc799><t:1797800400:D></color></b> Rainbow Karaoke                                         <b><color=#8fc799><t:1797800400:t></color></b>   2h   Room: Commons
+<sprite index=0> <b><color=#83ccf0><t:1797879600:D></color></b> Wholesome Coffee Hour EU                                <b><color=#83ccf0><t:1797879600:t></color></b>   2h   Room: Commons
+<sprite index=0> <b><color=#89b1dc><t:1797966000:D></color></b> Wholesome Coffee Hour EU                                <b><color=#89b1dc><t:1797966000:t></color></b>   2h   Room: Commons
+<sprite index=0> <b><color=#8f96c8><t:1797980400:D></color></b> Poetry Slam                                             <b><color=#8f96c8><t:1797980400:t></color></b>   1h   Room: Commons
+<sprite index=0> <b><color=#a08abd><t:1798052400:D></color></b> Wholesome Coffee Hour EU                                <b><color=#a08abd><t:1798052400:t></color></b>   2h   Room: Commons
+<sprite index=0> <b><color=#c293be><t:1798059600:D></color></b> Cassy's witching hour                                   <b><color=#c293be><t:1798059600:t></color></b>   1h   Room: Commons
+<sprite index=0> <b><color=#e59cc0><t:1798138800:D></color></b> Wholesome Coffee Hour EU                                <b><color=#e59cc0><t:1798138800:t></color></b>   2h   Room: Commons
+<sprite index=0> <b><color=#ed9dab><t:1798142400:D></color></b> Art Class with Prof. Polygone                           <b><color=#ed9dab><t:1798142400:t></color></b>   1h   Room: Art Room / DC
+<sprite index=0> <b><color=#ee9d91><t:1798225200:D></color></b> Voice Training with Prof․ Aurelia Vox ( EU )            <b><color=#ee9d91><t:1798225200:t></color></b>   1h   Room: Lecture Hall
+<sprite index=0> <b><color=#f0a37e><t:1798225200:D></color></b> Wholesome Coffee Hour EU                                <b><color=#f0a37e><t:1798225200:t></color></b>   2h   Room: Commons
+<sprite index=0> <b><color=#f6c48b><t:1798250400:D></color></b> Voice Training with Prof․ Aurelia Vox ( NA )            <b><color=#f6c48b><t:1798250400:t></color></b>   1h   Room: Lecture Hall
+<sprite index=0> <b><color=#fde597><t:1798311600:D></color></b> Wholesome Coffee Hour EU                                <b><color=#fde597><t:1798311600:t></color></b>   2h   Room: Commons
+<sprite index=0> <b><color=#e5e89b><t:1798318800:D></color></b> Voice Dysphoria Lecture                                 <b><color=#e5e89b><t:1798318800:t></color></b>   1h   Room: Lecture Hall
+<sprite index=0> <b><color=#bad89a><t:1798398000:D></color></b> Wholesome Coffee Hour EU                                <b><color=#bad89a><t:1798398000:t></color></b>   2h   Room: Commons
+<sprite index=0> <b><color=#8fc799><t:1798405200:D></color></b> Rainbow Karaoke                                         <b><color=#8fc799><t:1798405200:t></color></b>   2h   Room: Commons
 </size></SysPage>
 <SysPage="SUPPORT">
 <font="default">
